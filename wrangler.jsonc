@@ -1,1 +1,8 @@
-"directory": "./dist".
+{
+  "name": "nome-do-seu-projeto",
+  "compatibility_date": "2026-12-11",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
